@@ -1,0 +1,61 @@
+name: Refresh profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+  push:
+    paths:
+      - '.github/workflows/profile.yml'
+      - 'README.md'
+permissions:
+  contents: write
+concurrency: profile-refresh
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update public statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import os, json, subprocess, html
+          from pathlib import Path
+          def api(path):
+              return json.loads(subprocess.check_output(['gh','api',path]))
+          owner = os.environ['GITHUB_REPOSITORY_OWNER']
+          user = api(f'users/{owner}')
+          repos = []
+          page = 1
+          while True:
+              batch = api(f'users/{owner}/repos?type=owner&sort=pushed&direction=desc&per_page=100&page={page}')
+              repos.extend(r for r in batch if not r['private'] and not r['fork'] and r['name'].lower()!=owner.lower())
+              if len(batch)<100:
+                  break
+              page += 1
+          stars = sum(r['stargazers_count'] for r in repos)
+          lines = ['| Public repos | Stars on original projects | Followers |','| :---: | :---: | :---: |',
+                   f"| **{user['public_repos']}** | **{stars}** | **{user['followers']}** |"]
+          recent = [r for r in repos if r['pushed_at'] and not r['archived'] and r['size']][:4]
+          if recent:
+              lines += ['', '#### Latest pushes to my public projects', '', '| Repository | Main language | Last push (UTC) |','| --- | --- | --- |']
+              for r in recent:
+                  lang = html.escape(r['language'] or '—').replace('|','&#124;')
+                  lines.append(f"| [`{r['name']}`]({r['html_url']}) | {lang} | {r['pushed_at'][:10]} |")
+          file = Path('README.md')
+          data = file.read_text()
+          start, end = '<!-- github:start -->', '<!-- github:end -->'
+          if data.count(start)!=1 or data.count(end)!=1 or data.index(start)>data.index(end):
+              raise ValueError('Restore both GitHub markers in README.md')
+          file.write_text(data.split(start)[0]+start+'\n'+'\n'.join(lines)+'\n'+end+data.split(end)[1])
+          PY
+      - name: Save changes
+        run: |
+          git diff --quiet -- README.md && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m 'Refresh public GitHub activity'
+          git push
