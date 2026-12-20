@@ -7,6 +7,7 @@ on:
     paths:
       - '.github/workflows/profile.yml'
       - 'README.md'
+      - 'activity.py'
 permissions:
   contents: write
 concurrency: profile-refresh
@@ -46,11 +47,12 @@ jobs:
               raise ValueError('Restore both GitHub markers in README.md')
           file.write_text(data.split(start)[0]+start+'\n'+'\n'.join(lines)+'\n'+end+data.split(end)[1])
           PY
+          python3 activity.py
       - name: Save changes
         run: |
-          git diff --quiet -- README.md && exit 0
+          git diff --quiet -- README.md activity.svg && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md
+          git add README.md activity.svg
           git commit -m 'Refresh public GitHub activity'
           git push

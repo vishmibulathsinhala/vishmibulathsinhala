@@ -6,6 +6,8 @@
 
 <p>I’m looking for a <strong>software engineering internship</strong> and exploring cloud technologies and data science.</p>
 
+<img width="100%" src="activity.svg" alt="My last 26 weeks on GitHub. Taller columns represent more contributions.">
+
 <h2>Technology stack</h2>
 
 <p><strong>Languages</strong>　 <code>TypeScript</code> <code>JavaScript</code> <code>Java</code> <code>C</code></p>
@@ -23,7 +25,7 @@
 <p>🏆 Finalist in the <strong>Sri Lanka AI Challenge</strong> and <strong>Data Crunch</strong> in 2025.</p>
 <p>🎓 I serve as Vice President of INTECS and Director of Program and Event Coordination at IEEE WIE, University of Moratuwa.</p>
 
-<h2>GitHub activity</h2>
+<h2>GitHub statistics</h2>
 
 <!-- github:start -->
 <p>Public repositories · Stars received · Followers</p>

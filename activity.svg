@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="365" viewBox="0 0 1100 365">
+<style>
+@keyframes pulse{0%,100%{opacity:0} 6%{opacity:.85} 19%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.beam{animation:none!important}}
+</style>
+<rect width="1100" height="365" rx="20" fill="#0d1932"/>
+<g font-family="Arial,sans-serif">
+<text x="40" y="42" fill="#6cebdc" font-size="16" letter-spacing="3">GITHUB  /  26 WEEKS</text><text x="38" y="86" font-size="34" font-weight="bold" fill="#ffffff">Awaiting first GitHub sync</text><text x="1055" y="46" text-anchor="end" font-size="18" fill="#bfd5ee"></text><rect x="871" y="68" width="20" height="10" rx="3" fill="#213957"/><rect x="897" y="68" width="20" height="10" rx="3" fill="#556cdf"/><rect x="923" y="68" width="20" height="10" rx="3" fill="#469ff0"/><rect x="949" y="68" width="20" height="10" rx="3" fill="#16c9ca"/><rect x="975" y="68" width="20" height="10" rx="3" fill="#68ffe0"/><g fill="#bfd5ee" font-size="15"><text x="832" y="79">Less</text><text x="1007" y="79">More</text></g><text x="550" y="218" text-anchor="middle" fill="#75e8df" font-size="24">My contribution calendar will appear here after the first refresh.</text></g></svg>
