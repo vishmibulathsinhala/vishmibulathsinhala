@@ -1,26 +1,30 @@
-![Vishmi Bulathsinhala • Full-stack development and embedded systems](banner.svg)
+<img src="banner.svg" width="100%" alt="Vishmi Bulathsinhala · Full stack developer · University of Moratuwa, Sri Lanka">
 
-I'm an Information Technology undergraduate at the **University of Moratuwa** in Sri Lanka. I build web applications and embedded systems. Two of my favourite challenges so far have been helping a clinic manage consultations and getting 512 LEDs to respond to music.
+<p align="center"><a href="https://www.vishmibulathsinhala.me/"><img src="portfolio.svg" alt="Portfolio" width="116"></a> &nbsp; <a href="https://linkedin.com/in/vishmi-bulathsinhala"><img src="linkedin.svg" alt="LinkedIn" width="116"></a> &nbsp; <a href="mailto:vishmibulathsinhala@gmail.com"><img src="email.svg" alt="Email" width="116"></a></p>
 
-**[Explore my portfolio ↗](https://vishmi-portfolio.vercel.app/)**
+<p>Hi, I’m <strong>Vishmi</strong>, an IT undergraduate at the <strong>University of Moratuwa</strong>. I build full stack web applications with TypeScript, Next.js and PostgreSQL.</p>
 
-## Selected projects
+<p>I’m looking for a <strong>software engineering internship</strong> and exploring cloud technologies and data science.</p>
 
-| Project | What I built |
-| --- | --- |
-| 🩺 **Aspire Family Medical Center** | Worked in a team of two on a deployed clinic system. I built patient registration, QR employee ID cards and consultation reports that staff can email to patients. |
-| 💎 **Lumière Jewellery** | Built a jewellery store with product filters, a ring sizing guide and a checkout that reserves stock for 15 minutes. |
-| 🚆 **Smart Transit Companion** | Worked with Team Synexis on a travel assistant for bus and train queries in Sinhala, Tamil and English. We reached the finals of the Sri Lanka AI Challenge 2025. |
-| 🎵 **SonicGlow Cube** | Helped build an 8 × 8 × 8 LED cube with sound-responsive patterns, gesture controls and a web interface. |
+<h2>Technology stack</h2>
 
-## Tools I use
+<p><strong>Languages</strong>　 <code>TypeScript</code> <code>JavaScript</code> <code>Java</code> <code>C</code></p>
 
-**Web**　 `TypeScript` `Next.js` `Java` `Spring Boot` `Node.js`  
-**Data & deployment**　 `PostgreSQL` `Prisma` `Docker` `AWS` `Vercel`  
-**Hardware**　 `Arduino Mega` `ESP8266`
+<p><strong>Frontend</strong>　 <code>Next.js</code> <code>React</code> <code>Tailwind CSS</code> <code>Zustand</code></p>
 
-## On GitHub
+<p><strong>Backend</strong>　 <code>Node.js</code> <code>Express.js</code> <code>REST APIs</code> <code>GraphQL</code></p>
+
+<p><strong>Data</strong>　 <code>PostgreSQL</code> <code>MySQL</code> <code>DynamoDB</code> <code>Prisma</code></p>
+
+<p><strong>Cloud & tools</strong>　 <code>AWS Amplify</code> <code>Lambda</code> <code>Cognito</code> <code>Cloudflare R2</code> <code>Git</code> <code>Vitest</code></p>
+
+<h2>Beyond the code</h2>
+
+<p>🏆 Finalist in the <strong>Sri Lanka AI Challenge</strong> and <strong>Data Crunch</strong> in 2025.</p>
+<p>🎓 I serve as Vice President of INTECS and Director of Program and Event Coordination at IEEE WIE, University of Moratuwa.</p>
+
+<h2>GitHub activity</h2>
 
 <!-- github:start -->
-My public repository statistics and recent projects will appear here after the first sync.
+<p>Public repositories · Stars received · Followers</p>
 <!-- github:end -->

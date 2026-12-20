@@ -36,14 +36,9 @@ jobs:
                   break
               page += 1
           stars = sum(r['stargazers_count'] for r in repos)
-          lines = ['| Public repos | Stars on original projects | Followers |','| :---: | :---: | :---: |',
+          lines = ['| Public repos | Stars received¹ | Followers |','| :---: | :---: | :---: |',
                    f"| **{user['public_repos']}** | **{stars}** | **{user['followers']}** |"]
-          recent = [r for r in repos if r['pushed_at'] and not r['archived'] and r['size']][:4]
-          if recent:
-              lines += ['', '#### Latest pushes to my public projects', '', '| Repository | Main language | Last push (UTC) |','| --- | --- | --- |']
-              for r in recent:
-                  lang = html.escape(r['language'] or '—').replace('|','&#124;')
-                  lines.append(f"| [`{r['name']}`]({r['html_url']}) | {lang} | {r['pushed_at'][:10]} |")
+          lines += ['', '<sub>¹ Stars across my public repositories, excluding forks and this profile.</sub>']
           file = Path('README.md')
           data = file.read_text()
           start, end = '<!-- github:start -->', '<!-- github:end -->'
