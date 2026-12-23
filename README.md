@@ -28,5 +28,9 @@
 <h2>GitHub statistics</h2>
 
 <!-- github:start -->
-<p>Public repositories · Stars received · Followers</p>
+| Public repos | Stars received¹ | Followers |
+| :---: | :---: | :---: |
+| **1** | **0** | **8** |
+
+<sub>¹ Stars across my public repositories, excluding forks and this profile.</sub>
 <!-- github:end -->
